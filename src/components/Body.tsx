@@ -1,10 +1,10 @@
 import Meditation from "../images/meditation-space-glowing-heart-energy-cosmic-setting-person-meditates-light-emanating-their-set-against-vibrant-342768112.webp"
 import Crown from "../images/sahasrara-chakra-seventh-crown-chakra-symbol-sahasrara-chakra-seventh-crown-chakra-symbol-isolated-vector-icon-116103755.webp"
-import ThirdEye from "../images/third-eye-chakra-symbol-mosaic.webp"
-import Throat from "../images/throat-chakra-vector-illustration-166443966.webp"
+import ThirdEye from "../images/360_F_251230077_h2itNudLWNrPsHcgDdQekQgJVzYHJ4cr.jpg"
+import Throat from "../images/67691f03eb5bfa3289b3ea84_HD-wallpaper-throat-chakra-chakra-blue.jpg"
 import Heart from "../images/heart-chakra-768x768.png"
 import SolorPlexus from "../images/solarplexus-chakra-768x768.png"
-import Sacral from "../images/istockphoto-926802748-612x612.jpg"
+import Sacral from "../images/sacral-chakra-symbol.jpg"
 import Root from "../images/root-chakra-symbol.webp"
 
 export default function Body() {
@@ -27,7 +27,7 @@ export default function Body() {
         <img className="heart" src={Heart} alt="heart-chakra" />
         </div>
         <div className="image-wrapper">
-        <img className="solor-plexus" src={SolorPlexus} alt="solor-plexus-chakra"/>
+        <img className="solar-plexus" src={SolorPlexus} alt="solor-plexus-chakra"/>
         </div>
         <div className="image-wrapper">
         <img className="sacral" src={Sacral} alt="sacral chakra" />

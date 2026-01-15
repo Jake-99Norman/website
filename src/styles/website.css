@@ -6,6 +6,8 @@ body {
   margin: 0;
 }
 
+
+
 .header {
   margin: 0;
   padding: 0.5rem 0.5rem;
@@ -14,6 +16,7 @@ body {
 
 .header-title {
   color: purple;
+  font-size: 1.3em;
 }
 
 .header-nav {
@@ -24,10 +27,23 @@ body {
 
 .nav-links a {
   margin: 0.5em;
-  padding-left: 0.3em;
   color: white;
   text-decoration: none;
 }
+
+.nav-btn{
+  display: inline-block;
+  padding: 0.4em 0.8em;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links a .nav-btn:hover{
+ background-color: red;
+ color: blue;
+}
+
+
 
 /* body  */
 .meditation {
@@ -64,7 +80,6 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  z-index: 2;
   gap: 20px;
 }
 
@@ -74,23 +89,62 @@ body {
   object-fit: cover;
   object-position: center;
   display: block;
+  z-index: 2;
+
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  z-index: 5;
+}
+
+.crown-chakra:hover {
+  background-color: hsl(270, 80%, 50%);
+  box-shadow: 0 0 40px 3px hsl(270, 80%, 40%);
+  transform: scale(1.1);
+}
+
+.third-eye:hover {
+  background-color: hsl(225, 60%, 15%); /* optional glowing background */
+  box-shadow: 0 0 40px 3px hsl(225, 60%, 25%); /* glow effect */
+  transform: scale(1.1);
+}
+
+.throat:hover {
+  background-color: hsl(215, 25%, 28%); /* optional glowing background */
+  box-shadow: 0 0 40px 3px hsl(225, 50%, 38%); /* glow effect */
+  transform: scale(1.1);
 }
 
 .heart:hover {
-  background-color: yellow;                             /* optional glowing background */
-  box-shadow: 0 0 10px 3px rgba(255, 255, 0, 0.932);  /* glow effect */
-  transform: scale(1.1);    
+  background-color: hsl(45, 90%, 48%);
+  box-shadow: 0 0 40px 3px rgba(255, 255, 0, 0.932); /* glow effect */
+  transform: scale(1.1);
+}
+
+.solar-plexus:hover{
+  background-color: yellow; 
+  box-shadow: 0 0 40px 3px rgba(255, 255, 0, 0.932); 
+  transform: scale(1.1);
+}
+
+.sacral:hover{
+  background-color: hsl(22, 75%, 38%); /* optional glowing background */
+  box-shadow: 0 0 40px 3px hsl(22, 75%, 38%); /* glow effect */
+  transform: scale(1.1);
+}
+
+.root-chakra:hover{
+  background-color: hsl(345, 60%, 28%); /* optional glowing background */
+  box-shadow: 0 0 40px 3px hsl(345, 60%, 28%); /* glow effect */
+  transform: scale(1.1);
 }
 
 .image-wrapper {
   width: 40px;
   height: 40px;
-  border-radius: 50%;
-  overflow: hidden; /* crops extra whitespace */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  transition: all 0.3s ease;
 }
 
 .image-wrapper img {
