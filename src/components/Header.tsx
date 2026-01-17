@@ -4,15 +4,15 @@ export default function Header() {
       <nav className="header-nav">
         <h3 className="header-title">Free Your Soul</h3>
         <div className="nav-links">
-          <a className=" nav-btn" href="http://google.com">
+          <button className=" nav-btn" typeof="submit">
             About
-          </a>
-          <a className=" nav-btn" href="http://google.com">
+          </button>
+          <button className=" nav-btn" typeof="submit">
             Contact
-          </a>
-          <a className=" nav-btn" href="http://google.com">
+          </button>
+          <button className="nav-btn" typeof="submit">
             Pricing
-          </a>
+          </button>
         </div>
       </nav>
     </header>
